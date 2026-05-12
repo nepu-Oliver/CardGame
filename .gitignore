@@ -1,0 +1,28 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.vcxproj.user
+
+# Build outputs
+Debug/
+Release/
+x64/
+bin/
+obj/
+ipch/
+*.obj
+*.pch
+*.pdb
+*.ilk
+*.lib
+*.dll
+*.exe
+
+# Cocos2d-x generated build folders
+**/Debug.win32/
+**/Release.win32/
+**/build/
+
+# macOS / Linux noise
+.DS_Store
